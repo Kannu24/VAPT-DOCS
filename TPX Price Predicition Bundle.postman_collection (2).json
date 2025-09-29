@@ -1,0 +1,688 @@
+{
+	"info": {
+		"_postman_id": "0d364abe-8012-4307-b395-7fcac4bb5f7c",
+		"name": "TPX Price Predicition Bundle",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "22908249",
+		"_collection_link": "https://winter-rocket-201504.postman.co/workspace/New-Team-Workspace~873c5528-46d9-4897-a958-426db9ec80c9/collection/22908249-0d364abe-8012-4307-b395-7fcac4bb5f7c?action=share&source=collection_link&creator=22908249"
+	},
+	"item": [
+		{
+			"name": "https://api.thepricex.com/getvehiclevariant",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\r\n  \"modelid\": 1902,\r\n\r\n  \"caryear\": \"2015\",\r\n\r\n  \"vcategory\": \"4W\"\r\n\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/getvehiclevariant",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"getvehiclevariant"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/getvehiclefuel",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"variantid\":63394\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/getvehiclefuel",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"getvehiclefuel"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/gettopvehiclefuel",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "variantid",
+							"value": "63394",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/gettopvehiclefuel",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"gettopvehiclefuel"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/gettopvehiclevariant",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "modelid",
+							"value": "26",
+							"type": "text"
+						},
+						{
+							"key": "caryear",
+							"value": "2019",
+							"type": "text"
+						},
+						{
+							"key": "vcategory",
+							"value": "4w",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/gettopvehiclevariant",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"gettopvehiclevariant"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/getvehicleyear",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"modelid\":31,\r\n    \"vcategory\":\"4W\"\r\n    \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/getvehicleyear",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"getvehicleyear"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/predictedpricev2",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"vtype\": \"CV\",\r\n    \"make\": \"2\",\r\n    \"model\": \"26\",\r\n    \"variant\": \"39520\",\r\n    \"fuel\": \"3\",\r\n    \"regno\": \"CG26CH8459\",\r\n    \"mfgyear\": 2022,\r\n    \"METERREADING\": 23850,\r\n    \"clientId\": \"CL00000099\",\r\n    \"clientType\": \"1\",\r\n    \"userId\": \"\",\r\n    \"seller_segment\": \"\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/predictedpricev2",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"predictedpricev2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/getvehiclemodel",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"makeid\":26\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/getvehiclemodel",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"getvehiclemodel"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/topvehiclemake",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "vcategory",
+							"value": "4w",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/topvehiclemake",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"topvehiclemake"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/getvehiclemake",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABmBVwmdkk1CL7Oq8wbUDqEhvCAAmmh2bTSWdt_sADn3LDa6G_GXWLaE_Nc3-cnI9eTNudzF6uKp3CONAaPCRZL3lndDeD9ixpWQuFYoVlj9PB-GeaNpiPHf-qX-MWHNXTqiYpA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\r\n  \"vcategory\": \"4W\"\r\n\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/getvehiclemake",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"getvehiclemake"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/predictedpriceuat",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"vtype\": \"CV\",\r\n    \"make\": \"2\",\r\n    \"model\": \"26\",\r\n    \"variant\": \"39520\",\r\n    \"fuel\": \"3\",\r\n    \"regno\": \"CG26CH8459\",\r\n    \"mfgyear\": 2022,\r\n    \"METERREADING\": 23850,\r\n    \"clientId\": \"CL000000754\",\r\n    \"clientType\": \"1\",\r\n    \"userId\": \"\",\r\n    \"seller_segment\": \"\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/predictedpriceuat",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"predictedpriceuat"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/predictedsegpriceuat",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"vtype\": \"4W\",\r\n    \"make\": \"72\",\r\n    \"model\": \"2226\",\r\n    \"variant\": \"78448\",\r\n    \"fuel\": \"3\",\r\n    \"regno\": \"HR26CH8459\",\r\n    \"mfgyear\": 2022,\r\n    \"METERREADING\": 23850,\r\n    \"clientId\": \"CL000000110\",\r\n    \"clientType\": \"1\",\r\n    \"userId\": \"\",\r\n    \"seller_segment\": \"2\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/predictedsegpriceuat",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"predictedsegpriceuat"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/getvehicletype",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/getvehicletype",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"getvehicletype"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/updatereview",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\r\n  \"userreview\": \"5\",\r\n  \"hitid\": \"65498\",\r\n  \"hitfrom\": \"WEB\",\r\n  \"expectedprice\": \"\"\r\n\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/updatereview",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"updatereview"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/getvehiclefuel",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"variantid\":63394\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/getvehiclefuel",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"getvehiclefuel"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/gettopvehiclemodel",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "makeid",
+							"value": "26",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/gettopvehiclemodel",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"gettopvehiclemodel"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/gettopvehicleyear",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "modelid",
+							"value": "26",
+							"type": "text"
+						},
+						{
+							"key": "vcategory",
+							"value": "4w",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://api.thepricex.com/gettopvehicleyear",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"gettopvehicleyear"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://api.thepricex.com/getsellersegment",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "gAAAAABfrFHLzaml8MKwYUF-Mo9Nn8IK89LRcoiikKBMwor5I4Sp2LAhQQVKt4byA1cJgs3AbVuIUcvQVckSDimqsOz18SkU0lCBJ7OgIbGdyMhKconPR2K92LhBcq5ZUrnlHXjmCbJg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://api.thepricex.com/getsellersegment",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thepricex",
+						"com"
+					],
+					"path": [
+						"getsellersegment"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
